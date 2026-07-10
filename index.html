@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <base target="_top">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Virgo Barber Shop — Flores Vintage</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Rye&family=Vollkorn:ital,wght@0,400;0,600;1,400&family=Oswald:wght@400;500;600&display=swap" rel="stylesheet">
+  <?!= include('Stylesheet'); ?>
+</head>
+<body>
+
+  <!-- ===================== NAV ===================== -->
+  <header class="nav">
+    <div class="nav-inner">
+      <a class="brand" href="#top">
+        <img src="data:image/png;base64,<?!= include('Asset_Logo'); ?>" alt="Logo Virgo Barber Shop">
+        <span class="brand-name">Virgo Barber Shop</span>
+      </a>
+      <nav>
+        <ul class="nav-links" id="navLinks">
+          <li><a href="#beranda">Beranda</a></li>
+          <li><a href="#gaya">Gaya Rambut</a></li>
+          <li><a href="#aplikasi">Aplikasi</a></li>
+          <li><a href="#instagram">Galeri</a></li>
+          <li><a href="#kontak">Kontak</a></li>
+        </ul>
+      </nav>
+      <a class="nav-wa" href="https://wa.me/6283844281411" target="_blank" rel="noopener">Booking WA</a>
+      <button class="nav-toggle" id="navToggle" aria-label="Buka menu">☰</button>
+    </div>
+  </header>
+
+  <!-- ===================== HERO ===================== -->
+  <section class="hero" id="top">
+    <a id="beranda"></a>
+    <img class="hero-logo" src="data:image/png;base64,<?!= include('Asset_Logo'); ?>" alt="Lambang Virgo Barber Shop">
+    <p class="hero-eyebrow">Flores Vintage · Since Januari 2019</p>
+    <h1>Potongan Rapi,<br><span>Gaya Klasik yang Tahan Lama</span></h1>
+    <p class="lead">Virgo Barber Shop menghadirkan pengalaman cukur bergaya vintage di Flores — mulai dari taper fade klasik hingga edgar cut yang modern, dikerjakan oleh tangan yang terlatih dan teliti.</p>
+    <div class="hero-ctas">
+      <a class="btn btn-primary" href="https://wa.me/6283844281411" target="_blank" rel="noopener">Booking via WhatsApp</a>
+      <a class="btn btn-outline" href="#gaya">Lihat Gaya Potongan</a>
+    </div>
+  </section>
+
+  <div class="pole-divider" aria-hidden="true">
+    <span class="rule"></span>
+    <span class="pole"></span>
+    <span class="rule"></span>
+  </div>
+
+  <!-- ===================== GAYA POTONGAN ===================== -->
+  <section class="section" id="gaya">
+    <div class="section-head">
+      <p class="section-eyebrow">Andalan Kami</p>
+      <h2>Gaya Potongan Rambut</h2>
+      <p>Delapan gaya favorit pelanggan Virgo Barber Shop. Ketuk kartu untuk melihat foto lebih besar.</p>
+    </div>
+
+    <div class="style-grid">
+
+      <div class="card" data-name="Taper Fade" data-full="data:image/jpeg;base64,<?!= include('Asset_TaperFade'); ?>">
+        <div class="card-media">
+          <span class="card-tag">Klasik</span>
+          <img src="data:image/jpeg;base64,<?!= include('Asset_TaperFade'); ?>" alt="Taper Fade" loading="lazy">
+        </div>
+        <div class="card-body">
+          <h3>Taper Fade</h3>
+          <p>Bagian atas bertekstur dengan gradasi taper yang halus di sisi kepala — klasik, rapi, dan serbaguna untuk segala bentuk wajah.</p>
+        </div>
+      </div>
+
+      <div class="card" data-name="Biz Cut" data-full="data:image/jpeg;base64,<?!= include('Asset_BizCut'); ?>">
+        <div class="card-media">
+          <span class="card-tag">Low-Maintenance</span>
+          <img src="data:image/jpeg;base64,<?!= include('Asset_BizCut'); ?>" alt="Biz Cut" loading="lazy">
+        </div>
+        <div class="card-body">
+          <h3>Biz Cut</h3>
+          <p>Potongan pendek seragam dengan fade rapi di sisi. Bersih, profesional, dan mudah dirawat sehari-hari.</p>
+        </div>
+      </div>
+
+      <div class="card" data-name="Burst Fade" data-full="data:image/jpeg;base64,<?!= include('Asset_BurstFade'); ?>">
+        <div class="card-media">
+          <span class="card-tag">Bertekstur</span>
+          <img src="data:image/jpeg;base64,<?!= include('Asset_BurstFade'); ?>" alt="Burst Fade" loading="lazy">
+        </div>
+        <div class="card-body">
+          <h3>Burst Fade</h3>
+          <p>Tapering melingkar mengikuti bentuk telinga dengan fade di belakang yang mengikuti garis rambut alami.</p>
+        </div>
+      </div>
+
+      <div class="card" data-name="Mullet" data-full="data:image/jpeg;base64,<?!= include('Asset_Mullet'); ?>">
+        <div class="card-media">
+          <span class="card-tag">Berani</span>
+          <img src="data:image/jpeg;base64,<?!= include('Asset_Mullet'); ?>" alt="Mullet" loading="lazy">
+        </div>
+        <div class="card-body">
+          <h3>Mullet</h3>
+          <p>Pendek di samping, panjang di belakang, dengan lapisan bertekstur dan flow alami — gaya mullet versi modern.</p>
+        </div>
+      </div>
+
+      <div class="card" data-name="Edgar Cut" data-full="data:image/jpeg;base64,<?!= include('Asset_EdgarCut'); ?>">
+        <div class="card-media">
+          <span class="card-tag">Modern</span>
+          <img src="data:image/jpeg;base64,<?!= include('Asset_EdgarCut'); ?>" alt="Edgar Cut" loading="lazy">
+        </div>
+        <div class="card-body">
+          <h3>Edgar Cut</h3>
+          <p>Fringe lurus rata dengan bagian atas tebal bertekstur dan sisi taper fade. Rapi dan tegas.</p>
+        </div>
+      </div>
+
+      <div class="card" data-name="Low Fade" data-full="data:image/jpeg;base64,<?!= include('Asset_LowFade'); ?>">
+        <div class="card-media">
+          <span class="card-tag">Fleksibel</span>
+          <img src="data:image/jpeg;base64,<?!= include('Asset_LowFade'); ?>" alt="Low Fade" loading="lazy">
+        </div>
+        <div class="card-body">
+          <h3>Low Fade</h3>
+          <p>Gradasi tipis dimulai rendah di atas telinga dengan transisi halus. Bagian atas bebas dipanjangkan sesuai selera.</p>
+        </div>
+      </div>
+
+      <div class="card" data-name="Comma Hair" data-full="data:image/jpeg;base64,<?!= include('Asset_CommaHair'); ?>">
+        <div class="card-media">
+          <span class="card-tag">Soft &amp; Stylish</span>
+          <img src="data:image/jpeg;base64,<?!= include('Asset_CommaHair'); ?>" alt="Comma Hair" loading="lazy">
+        </div>
+        <div class="card-body">
+          <h3>Comma Hair</h3>
+          <p>Poni depan dibentuk melengkung menyerupai koma yang jatuh alami di dahi — kesan lembut dan modis.</p>
+        </div>
+      </div>
+
+      <div class="card" data-name="French Crop" data-full="data:image/jpeg;base64,<?!= include('Asset_FrenchCrop'); ?>">
+        <div class="card-media">
+          <span class="card-tag">Rapi &amp; Maskulin</span>
+          <img src="data:image/jpeg;base64,<?!= include('Asset_FrenchCrop'); ?>" alt="French Crop" loading="lazy">
+        </div>
+        <div class="card-body">
+          <h3>French Crop</h3>
+          <p>Poni pendek lurus ke depan dengan tekstur berantakan di atas dan samping taper fade rendah-sedang.</p>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ===================== DOWNLOAD APLIKASI ===================== -->
+  <section class="download" id="aplikasi">
+    <div class="download-inner">
+      <div>
+        <p class="section-eyebrow">Booking Digital</p>
+        <h2>Rambut Keren Dimulai dari Aplikasi Virgo Barbershop</h2>
+        <p class="lead-text">Booking potong rambut jadi lebih mudah — pilih jadwal, pilih gaya, dan datang tanpa antre. Unduh aplikasinya dan rasakan layanan premium Virgo Barbershop dari genggaman tangan.</p>
+
+        <div class="feature-list">
+          <div class="feature-row">
+            <span class="feature-icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg>
+            </span>
+            <div class="feature-text">
+              <h4>Booking Lebih Mudah</h4>
+              <p>Pesan kapan saja, tanpa perlu datang langsung ke tempat.</p>
+            </div>
+          </div>
+          <div class="feature-row">
+            <span class="feature-icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg>
+            </span>
+            <div class="feature-text">
+              <h4>Pilih Waktu Sesuai Kamu</h4>
+              <p>Atur jadwal potong sesuai waktu luangmu sendiri.</p>
+            </div>
+          </div>
+          <div class="feature-row">
+            <span class="feature-icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 2l2.6 5.9 6.4.6-4.8 4.3 1.4 6.3L12 15.9 6.4 19.1l1.4-6.3-4.8-4.3 6.4-.6z"/></svg>
+            </span>
+            <div class="feature-text">
+              <h4>Layanan Premium</h4>
+              <p>Pengalaman terbaik dengan barber profesional dan terlatih.</p>
+            </div>
+          </div>
+        </div>
+
+        <a class="btn btn-primary" href="https://q.me-qr.com/rii56f1p" target="_blank" rel="noopener">Download Aplikasi</a>
+        <p class="download-note">Atau scan QR di samping langsung dari kamera HP kamu.</p>
+      </div>
+
+      <div class="download-visuals">
+        <div class="poster-frame">
+          <img src="data:image/jpeg;base64,<?!= include('Asset_PromoPoster'); ?>" alt="Promosi aplikasi Virgo Barbershop">
+        </div>
+        <div class="qr-card">
+          <img src="data:image/png;base64,<?!= include('Asset_QRDownload'); ?>" alt="QR code download aplikasi Virgo Barbershop">
+          <span>Scan untuk download</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== INSTAGRAM ===================== -->
+  <section class="section" id="instagram">
+    <a id="galeri"></a>
+    <div class="section-head">
+      <p class="section-eyebrow">Portofolio Terbaru</p>
+      <h2>Galeri di Instagram</h2>
+      <p>Instagram belum menyediakan widget resmi untuk menampilkan seluruh feed profil secara otomatis di situs lain — jadi tombol di bawah akan membuka galeri lengkap langsung di Instagram.</p>
+    </div>
+    <div class="ig-card">
+      <div class="ig-icon" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <rect x="2" y="2" width="20" height="20" rx="6" stroke="#100C09" stroke-width="1.8"/>
+          <circle cx="12" cy="12" r="5" stroke="#100C09" stroke-width="1.8"/>
+          <circle cx="17.5" cy="6.5" r="1.2" fill="#100C09"/>
+        </svg>
+      </div>
+      <h3>@virgo_barhershop</h3>
+      <p class="ig-handle">Instagram Resmi Virgo Barber Shop</p>
+      <p class="ig-note">Lihat hasil potongan terbaru, before-after, dan aktivitas di barbershop kami.</p>
+      <a class="btn btn-primary" href="https://www.instagram.com/virgo_barhershop/" target="_blank" rel="noopener">Buka Galeri Instagram</a>
+    </div>
+  </section>
+
+  <!-- ===================== KONTAK ===================== -->
+  <section class="contact" id="kontak">
+    <div class="contact-inner">
+      <div>
+        <h2>Siap Tampil Lebih Rapi?</h2>
+        <p>Booking jadwal cukur kamu sekarang melalui WhatsApp, atau datang langsung ke Virgo Barber Shop, Flores.</p>
+        <a class="btn btn-primary" href="https://wa.me/6283844281411" target="_blank" rel="noopener">Chat WhatsApp Sekarang</a>
+      </div>
+      <div class="contact-info">
+        <div class="contact-row">
+          <svg class="ico" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.12.86.32 1.7.6 2.51a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.57-1.17a2 2 0 0 1 2.11-.45c.81.28 1.65.48 2.51.6A2 2 0 0 1 22 16.92z"/></svg>
+          0838-4428-1411
+        </div>
+        <div class="contact-row">
+          <svg class="ico" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+          Flores, Nusa Tenggara Timur
+        </div>
+        <div class="contact-row">
+          <svg class="ico" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="2" y="2" width="20" height="20" rx="6"/><circle cx="12" cy="12" r="5"/><circle cx="17.5" cy="6.5" r="1.1" fill="currentColor" stroke="none"/></svg>
+          @virgo_barhershop
+        </div>
+        <div class="contact-row stars">★★★★★</div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    © <span id="year"></span> Virgo Barber Shop — Flores Vintage. Since Januari 2019.
+  </footer>
+
+  <!-- ===================== FLOATING WA ===================== -->
+  <a class="wa-float" href="https://wa.me/6283844281411" target="_blank" rel="noopener" aria-label="Chat WhatsApp">
+    <svg viewBox="0 0 32 32"><path d="M16.004 3C9.377 3 4 8.373 4 15c0 2.386.696 4.605 1.897 6.47L4 29l7.72-1.86A11.94 11.94 0 0 0 16.004 27C22.63 27 28 21.627 28 15S22.63 3 16.004 3zm0 21.7c-1.9 0-3.66-.55-5.15-1.5l-.37-.22-4.58 1.1 1.13-4.46-.24-.38A9.66 9.66 0 0 1 5.3 15c0-5.9 4.8-10.7 10.7-10.7S26.7 9.1 26.7 15s-4.8 9.7-10.696 9.7zm5.87-7.28c-.32-.16-1.9-.94-2.2-1.05-.3-.11-.51-.16-.73.16-.21.32-.83 1.05-1.02 1.26-.19.21-.38.24-.7.08-.32-.16-1.36-.5-2.6-1.6-.96-.86-1.6-1.9-1.79-2.22-.19-.32-.02-.5.14-.66.14-.14.32-.38.48-.56.16-.19.21-.32.32-.53.11-.21.05-.4-.03-.56-.08-.16-.73-1.76-1-2.4-.26-.63-.53-.55-.73-.56h-.62c-.21 0-.56.08-.85.4-.29.32-1.12 1.1-1.12 2.68 0 1.58 1.15 3.1 1.31 3.32.16.21 2.26 3.45 5.47 4.84.76.33 1.36.53 1.83.67.77.25 1.47.21 2.02.13.62-.09 1.9-.78 2.17-1.53.27-.75.27-1.4.19-1.53-.08-.13-.29-.21-.61-.37z"/></svg>
+  </a>
+
+  <!-- ===================== LIGHTBOX ===================== -->
+  <figure class="lightbox" id="lightbox">
+    <img id="lightboxImg" src="" alt="">
+    <figcaption id="lightboxCaption"></figcaption>
+    <p class="lightbox-hint">Ketuk di mana saja untuk menutup</p>
+  </figure>
+
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+  <?!= include('JavaScript'); ?>
+</body>
+</html>
